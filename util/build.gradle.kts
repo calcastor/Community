@@ -4,7 +4,7 @@ plugins {
 }
 
 dependencies {
-    compileOnly("dev.pgm.paper:paper-api:1.8_26.1.2-SNAPSHOT")
+    compileOnly("dev.pgm.paper:paper-api:1.8_26.3-SNAPSHOT")
 }
 
 publishing {

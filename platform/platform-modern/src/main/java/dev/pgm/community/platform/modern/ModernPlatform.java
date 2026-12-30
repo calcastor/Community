@@ -7,7 +7,7 @@ import dev.pgm.community.util.Platform;
 import dev.pgm.community.util.Supports;
 import org.bukkit.plugin.Plugin;
 
-@Supports(value = PAPER, minVersion = "26.1.2", priority = HIGHEST)
+@Supports(value = PAPER, minVersion = "26.3", priority = HIGHEST)
 public class ModernPlatform implements Platform.Manifest {
   private PacketManipulations packetManipulations;
 

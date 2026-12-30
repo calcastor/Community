@@ -7,7 +7,7 @@ plugins {
 }
 
 dependencies {
-    compileOnly("dev.pgm.paper:paper-api:1.8_26.1.2-SNAPSHOT")
+    compileOnly("dev.pgm.paper:paper-api:1.8_26.3-SNAPSHOT")
     compileOnly("tc.oc.occ:Database:2.0.0-SNAPSHOT")
 
     implementation(project(":util"))
@@ -69,7 +69,7 @@ tasks {
                 mapOf(
                     "name" to name,
                     "description" to description,
-                    "apiVersion" to "26.1.2",
+                    "apiVersion" to "26.3",
                     "mainClass" to "dev.pgm.community.Community",
                     "version" to version,
                     "commitHash" to commitHash.get(),

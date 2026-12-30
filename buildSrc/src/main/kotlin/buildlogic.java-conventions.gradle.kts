@@ -39,7 +39,7 @@ dependencies {
     api("net.kyori:adventure-text-serializer-plain:5.2.0")
     // adventure-platform fork supporting Adventure 5.x
     // https://github.com/OvercastCommunity/adventure-platform
-    api("com.github.OvercastCommunity.adventure-platform:adventure-platform-bukkit:ceb8ff2899")
+    api("com.github.OvercastCommunity.adventure-platform:adventure-platform-bukkit:6c0558b4ea")
     api("org.reflections:reflections:0.10.2")
 
     // Annotations
