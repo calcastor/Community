@@ -51,7 +51,7 @@ dependencies {
     compileOnly("tc.oc.pgm:util:0.16-SNAPSHOT")
     compileOnly("tc.oc.occ:Environment:1.0.0-SNAPSHOT")
     compileOnly("org.incendo:cloud-annotations:2.1.0")
-    compileOnly("com.github.retrooper:packetevents-spigot:2.14.0")
+    compileOnly("com.github.retrooper:packetevents-spigot:2.15.1")
 
     // Paper and SportPaper include these (or equivalents)
     compileOnly("it.unimi.dsi:fastutil:8.5.15")
@@ -79,7 +79,7 @@ spotless {
         removeUnusedImports()
         trimTrailingWhitespace()
         formatAnnotations()
-        palantirJavaFormat("2.101.0").style("GOOGLE").formatJavadoc(true)
+        palantirJavaFormat("2.103.0").style("GOOGLE").formatJavadoc(true)
     }
 }
 
