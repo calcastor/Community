@@ -71,8 +71,7 @@ public interface PollComponents {
     TextComponent.Builder hover = text();
 
     HoverEvent<?> existingHover = action.getButtonValue(mixed).hoverEvent();
-    if (existingHover != null) {
-      TextComponent existingHoverMsg = (TextComponent) existingHover.value();
+    if (existingHover != null && existingHover.value() instanceof Component existingHoverMsg) {
       hover.append(existingHoverMsg).appendNewline();
     }
 
